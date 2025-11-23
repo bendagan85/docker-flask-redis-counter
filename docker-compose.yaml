@@ -1,0 +1,17 @@
+version: '3'
+services:
+  app_container:
+    build: .
+    ports:
+      - "5000:5000"
+    depends_on:        
+      - redis_container
+
+  redis_container:
+    image: redis:7-alpine
+
+
+  
+
+  
+
